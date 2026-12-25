@@ -45,6 +45,7 @@ export SCRIPTS="$HOME/.config/scripts"
 #~~~~~~~~~PATH~~~~~~~~~~~~
 
 export PATH="$HOME/.config/scripts:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 #~~~~~~~~~~Alias~~~~~~~~~~ 
 alias ls="ls --color=auto"
